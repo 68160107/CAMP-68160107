@@ -5,6 +5,9 @@ body{
 h1{
     color: chartreuse;
 }
+h1:hover{
+    color: blueviolet!important;
+}
 .col{
     font-weight: 600;
 }
