@@ -1,8 +1,17 @@
 <h1>Workshop #HTML-FORM</h1>
+<link rel="stylesheet" href="../../public/asset/mystyle.css">
+<style>
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+    }
+</style>
 <table>
     <form>
         <tr>
-
             <td>
                 <label for="username">ชื่อ &emsp; </label>
             </td>
@@ -71,7 +80,6 @@
         <tr>
             <td><input type="reset" value="Reset"></td>
             <td><input type="submit" value="Submit"></td>
-            <td><input type="Test" value = "Test"></td>
         </tr>
     </form>
 </table>
