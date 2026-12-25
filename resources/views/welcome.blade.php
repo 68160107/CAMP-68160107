@@ -71,6 +71,7 @@
         <tr>
             <td><input type="reset" value="Reset"></td>
             <td><input type="submit" value="Submit"></td>
+            <td><input type="Test" value = "Test"></td>
         </tr>
     </form>
 </table>
